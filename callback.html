@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WORLD TRENDS AI — TikTok Authorization</title>
+</head>
+<body>
+  <h2>TikTok authorization completed</h2>
+  <p>You can now return to WORLD TRENDS AI.</p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+
+    if (code) {
+      localStorage.setItem("tiktok_auth_code", code);
+    }
+  </script>
+</body>
+</html>
